@@ -1,0 +1,35 @@
+INSERT INTO users (username, firstName, lastName, age) VALUES ('jdoe', 'john', 'doe', 35);
+INSERT INTO users (username, firstName, lastName, age) VALUES('asmith', 'Alice', 'Smith', 20);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('bdoe', 'Bob', 'Doe', 33);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('cjohnson', 'Charlie', 'Johnson', 41);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('dlee', 'David', 'Lee', 19);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('ejones', 'Eve', 'Jones', 30);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('fkim', 'Frank', 'Kim', 15);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('gwhite', 'Grace', 'White', 22);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('hwang', 'Henry', 'Wang', 19);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('ijones', 'Ivy', 'Jones', 50);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('jdoe', 'John', 'Doe', 65);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('klee', 'Kevin', 'Lee', 62);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('lchen', 'Linda', 'Chen', 24);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('mlee', 'Michael', 'Lee', 29);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('nkim', 'Nancy', 'Kim', 18);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('ojohnson', 'Oscar', 'Johnson', 40);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('pchen', 'Peter', 'Chen', 55);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('qwang', 'Quincy', 'Wang', 28);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('rjones', 'Rachel', 'Jones', 37);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('slee', 'Sam', 'Lee', 21);
+INSERT INTO users (username, firstName, lastName, age) VALUES ('tkim', 'Tina', 'Kim', 26);
+SELECT* FROM users;
+UPDATE users SET firstNAme = 'Jane', lastName = 'Doe' WHERE username = 'jdoe'; 
+DELETE FROM users WHERE username = 'jdoe';
+SELECT firstName, lastName FROM users WHERE lastName = 'Doe';
+SELECT firstName AS First, lastName as Last FROM users;
+SELECT username, age + 10 AS ageIn 10Years FROM users;
+SELECT concat(firstName, '', lastName) AS fullName FROM users;
+SELECT * FROM users ORDER BY age DESC;
+SELECT * FROM users ORDER BY lastName ASC, firstName ASC;
+SELECT*FROM users LIMIT 5;
+SELECT*FROM users LIMIT 5 offset 5;
+SELECT* FROM users ORDER BY lastName ASC LIMIT 10 OFFSET 20;
+
+
